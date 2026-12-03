@@ -4,14 +4,6 @@ A local web application that calls Amazon Bedrock to propose bounding boxes for 
 
 **Prototype only.** This app does not train a task-specific model. Few-shot images provide context; they do not update model weights. Predictions may miss defects or include normal regions. This is not for production use and is not an official AWS guide.
 
-**Labels & Prompt 01 → Save → Image Analysis 02 → Preview request → Generate Prelabels → Review**
-
-## Demo video
-
-[![Watch the Prelabel Studio demo on YouTube](https://img.youtube.com/vi/UxSddCxZFfk/hqdefault.jpg)](https://youtu.be/UxSddCxZFfk)
-
-**[Watch the demo on YouTube](https://youtu.be/UxSddCxZFfk)** — Click the thumbnail or link to open the video on YouTube.
-
 ## 1. Requirements and quick start
 
 - Python 3.11 or later. On Windows, also install the Python launcher (`py`).
@@ -274,6 +266,14 @@ Changing labels, instructions, references, targets, model, or prediction mode in
 
 Confidence percentages are model self-estimates, not measured accuracy or calibrated probabilities. Missing confidence is displayed as not provided. No predictions does not establish that an image is normal. Failed responses never become fabricated fallback boxes.
 
+## Demo video
+**Labels & Prompt 01 → Save → Image Analysis 02 → Preview request → Generate Prelabels → Review**
+
+
+https://github.com/user-attachments/assets/301f4578-6943-41a3-93b6-bc2ae1ad32ff
+
+**[Watch the demo on YouTube](https://youtu.be/UxSddCxZFfk)** — Click the thumbnail or link to open the video on YouTube.
+
 ### Where to edit the Full final prompt
 
 **Full final prompt** is a read-only preview assembled from the settings below. Edit the source settings, then click **Preview images & final prompt** again; typing into the preview itself is not supported.
@@ -380,11 +380,5 @@ Distribute source files and configuration examples only. `.gitignore` excludes `
 ## Security scan review
 
 See [the scan review](docs/security-scan-review.md) for the supplied 22 findings, code changes, false-positive analysis, and verification scope. Rescan the updated distribution with the original service before treating those findings as closed.
-
-### Build a clean source ZIP
-
-```bash
-python scripts/build_distribution.py --output ../outputs/bedrock-prelabel-web-security-fixed.zip
-```
 
 This command uses an explicit source-file allowlist. Do not compress the entire working folder with old ZIPs inside it: scanners may also inspect those obsolete nested archives. Add newly required source files to the builder allowlist before distributing.
