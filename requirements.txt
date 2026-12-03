@@ -1,0 +1,8 @@
+fastapi==0.135.2
+uvicorn==0.42.0
+boto3==1.43.88
+Pillow==12.1.1
+python-multipart==0.0.22
+python-dotenv==1.2.2
+truststore==0.10.4
+defusedxml==0.7.1

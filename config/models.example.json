@@ -1,0 +1,24 @@
+{
+  "models": [
+    {
+      "key": "vision-primary",
+      "display_name": "Approved vision model A",
+      "region": "us-east-1",
+      "invoke_id": "REPLACE_WITH_MODEL_OR_INFERENCE_PROFILE_ID",
+      "max_output_tokens": 4096,
+      "max_image_side": 4096,
+      "max_image_bytes": 3000000,
+      "enabled": true
+    },
+    {
+      "key": "vision-secondary",
+      "display_name": "Approved vision model B",
+      "region": "us-east-1",
+      "invoke_id": "REPLACE_WITH_ANOTHER_MODEL_OR_INFERENCE_PROFILE_ID",
+      "max_output_tokens": 4096,
+      "max_image_side": 4096,
+      "max_image_bytes": 3000000,
+      "enabled": false
+    }
+  ]
+}

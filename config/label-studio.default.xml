@@ -1,0 +1,26 @@
+<View>
+  <Header value="FAOI object review"/>
+  <Header value="Customer references, model predictions and human annotations have separate provenance. This interface does not establish image-level NORMAL or DEFECT ground truth."/>
+  <Image name="image" value="$image" zoom="true"/>
+  <RectangleLabels name="objects" toName="image">
+    <Label value="T22" background="#f87171"/>
+    <Label value="T21" background="#fb923c"/>
+    <Label value="T23" background="#fbbf24"/>
+    <Label value="B111A" background="#facc15"/>
+    <Label value="T46" background="#a3e635"/>
+    <Label value="T12" background="#4ade80"/>
+    <Label value="overkill" background="#34d399"/>
+    <Label value="T45A" background="#2dd4bf"/>
+    <Label value="T54A" background="#22d3ee"/>
+    <Label value="T84" background="#38bdf8"/>
+    <Label value="T45B" background="#818cf8"/>
+    <Label value="T11A" background="#a78bfa"/>
+    <Label value="T34" background="#e879f9"/>
+    <Label value="B111B" background="#f472b6"/>
+  </RectangleLabels>
+  <Choices name="object_review_status" toName="image" choice="single" required="true">
+    <Choice value="REVIEWED"/>
+    <Choice value="HELD"/>
+  </Choices>
+  <TextArea name="review_note" toName="image" rows="3" placeholder="Explain a held object review; do not enter credentials."/>
+</View>
