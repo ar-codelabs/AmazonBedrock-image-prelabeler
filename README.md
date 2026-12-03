@@ -376,9 +376,3 @@ Distribute source files and configuration examples only. `.gitignore` excludes `
 - Bedrock inference profiles: https://docs.aws.amazon.com/bedrock/latest/userguide/inference-profiles-use.html
 - Bedrock Converse API: https://docs.aws.amazon.com/bedrock/latest/APIReference/API_runtime_Converse.html
 - Label Studio prediction format: https://labelstud.io/guide/predictions.html
-
-## Security scan review
-
-See [the scan review](docs/security-scan-review.md) for the supplied 22 findings, code changes, false-positive analysis, and verification scope. Rescan the updated distribution with the original service before treating those findings as closed.
-
-This command uses an explicit source-file allowlist. Do not compress the entire working folder with old ZIPs inside it: scanners may also inspect those obsolete nested archives. Add newly required source files to the builder allowlist before distributing.
